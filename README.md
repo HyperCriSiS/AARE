@@ -97,6 +97,11 @@ pull request is linked then.
 | Screen-capture consent given again is kept | [#308](https://github.com/prototux/AARE/pull/308) | ✅ 1.6.0 |
 | Video headers sent only once, for head units that drop the stream otherwise | [#385](https://github.com/prototux/AARE/pull/385) | ✅ main, next release |
 | No driving auto-reply from an app muted for the car | [#417](https://github.com/prototux/AARE/pull/417) | ✅ main, next release |
+| Car themes: Frosted glass and Dark glass | [#362](https://github.com/prototux/AARE/pull/362) | ✅ main, next release |
+| Style lists: a dot in each style's colors | [#361](https://github.com/prototux/AARE/pull/361) | ✅ 1.6.0 |
+| Connection log: less private data | [#365](https://github.com/prototux/AARE/pull/365) | ✅ main, next release |
+| Verbose log: how the car takes the video | [#366](https://github.com/prototux/AARE/pull/366) | ✅ main, next release |
+| Desktop head unit: no race between the bye-bye and its answer | [#371](https://github.com/prototux/AARE/pull/371) (closed) |  |
 | A cleaner media card, the next calendar events on the dashboard, switches in the car's Settings app for weather, calendar and the phone screen |  |  |
 
 ## 📦 Installation

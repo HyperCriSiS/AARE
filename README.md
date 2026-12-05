@@ -10,10 +10,10 @@
 
 This is a fork of [prototux/AARE](https://github.com/prototux/AARE), the open-source phone side of
 Android Auto, tuned for Mercedes-Benz MBUX head units. It is used daily with an A-Class (A 250 e,
-2024, MBUX by Harman) over USB, on a Pixel 10 Pro. Everything AARE does is here too; the fork adds
-a car screen built for a wide, short display and fixes found on the way. It isn't a separate
-project: upstream changes come in regularly, and each feature goes back to upstream as a pull
-request once it works in the car. The fork's own releases just get them into cars sooner.
+2024, MBUX by Harman) over USB, on a Pixel 10 Pro. Most of what upstream AARE does is here too, brought over by hand one change at a time; the fork
+adds a car screen built for a wide, short display and fixes found on the way. Its features are sent
+upstream as pull requests once they work in the car; the [upstream status](#-upstream-status) shows
+where each one stands. The fork's own releases get them into cars sooner.
 
 > [!IMPORTANT]
 > MBUX only accepts a Google-issued phone certificate: download it in the app under

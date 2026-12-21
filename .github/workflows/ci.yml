@@ -4,6 +4,8 @@ name: CI
 on:
   push:
     branches: [main]
+    # Docs alone build nothing. Not on pull requests, where the checks are required.
+    paths-ignore: ['**.md', 'docs/**', 'LICENSE']
   pull_request:
   # Pull requests opened with the workflow token get no checks of their own: the update agent
   # starts this run on their branch.

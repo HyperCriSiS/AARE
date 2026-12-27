@@ -7,6 +7,10 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
 
   - package-ecosystem: gradle
     directory: /
@@ -15,6 +19,10 @@ updates:
     groups:
       gradle:
         patterns: ["*"]
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
     ignore:
       # A new Car App Library version changes the host API our template rendering implements
       # (1.9.0-alpha03 broke the build): move to a new minor version deliberately, by hand.
